@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:postgresql://localhost:15432/switchly
+    username: switchly
+    password: switchly
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
